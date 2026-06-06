@@ -38,9 +38,70 @@
   border-radius: 8px;
   border: 1px solid #ff3333;
   box-shadow: 0 4px 20px rgba(0,0,0,0.4);
-  pointer-events: none;
+  pointer-events: auto;
   user-select: none;
   opacity: 0.92;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.element-remover-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.element-remover-status {
+  color: #8f8;
+  margin: 0 4px;
+}
+
+.element-remover-btn {
+  background: #333 !important;
+  color: #f0f0f0 !important;
+  border: 1px solid #555 !important;
+  border-radius: 5px !important;
+  padding: 3px 10px !important;
+  font: 12px/1.4 system-ui, sans-serif !important;
+  cursor: pointer !important;
+  margin-left: 4px;
+}
+
+.element-remover-btn:hover {
+  background: #444 !important;
+  border-color: #ff3333 !important;
+}
+
+/* Saved removal set chips */
+.element-remover-chip {
+  display: inline-flex;
+  align-items: center;
+}
+
+.element-remover-chip-apply {
+  border-radius: 5px 0 0 5px !important;
+  margin-left: 0 !important;
+}
+
+.element-remover-chip-delete {
+  border-radius: 0 5px 5px 0 !important;
+  border-left: none !important;
+  margin-left: 0 !important;
+  padding: 3px 7px !important;
+  color: #aaa !important;
+}
+
+.element-remover-chip-delete:hover {
+  color: #ff3333 !important;
+}
+
+.element-remover-chip-active .element-remover-chip-apply {
+  border-color: #8f8 !important;
 }
 
 .element-remover-banner kbd {

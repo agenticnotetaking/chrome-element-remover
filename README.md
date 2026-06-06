@@ -9,6 +9,14 @@
 
 ![video demo](readme/usage.gif)
 
+## Saved removal sets (per site)
+
+- `Ctrl+S` (or the 💾 Save as… button) saves everything you removed this session as a **named removal set** for the current site (saving under an existing name adds to that set)
+- A site can have multiple sets; they show up as chips in the banner when you activate the plugin
+- Click a chip (🧨 name) to apply that set — applied sets keep working on content that renders in later (SPAs)
+- `Ctrl+Z` undoes replayed removals too
+- The × on a chip deletes that set
+
 ## How to install
 
 1) Download this repo
